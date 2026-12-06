@@ -1,0 +1,29 @@
+# --- Secrets: never commit these ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# --- Go ---
+/kyn-go/bin/
+/kyn-go/api
+*.test
+*.out
+coverage.*
+
+# --- Terraform (state files can contain secrets) ---
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+!*.tfvars.example
+crash.log
+
+# --- Kubernetes ---
+kubeconfig*
+
+# --- Editors / OS ---
+.DS_Store
+.idea/
+.vscode/
